@@ -32,7 +32,7 @@ try {
     }
 
     // compile is copied; optional (excluded by RarMojo), provided and test (outside runtime scope) are not
-    assert jars == ( ["javax.inject-1.jar"] as Set ) : "unexpected jars in rar: " + jars
+    assert jars == ( ["compile-lib-1.0.jar"] as Set ) : "unexpected jars in rar: " + jars
 }
 finally {
     rar.close()
